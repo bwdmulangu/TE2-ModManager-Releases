@@ -1,4 +1,9 @@
 {
   "schema": 1,
-  "latest": null
+  "latest": {
+    "schema": 1,
+    "version": "1.0.0",
+    "notes": "Vers\u00E3o 1.0.0 \u2014 Lan\u00E7amento inicial\n\n- Controles personalizados e atalhos direcionais.\n- Fabrica\u00E7\u00E3o r\u00E1pida de itens.\n- A\u00E7\u00F5es r\u00E1pidas configur\u00E1veis.\n- Melhorias no invent\u00E1rio e na troca de roupas.\n- Corrida intensa desbloqueada com fitness m\u00E1ximo.\n- Progress\u00E3o de dano baseada na for\u00E7a.\n- Melhorias na navega\u00E7\u00E3o e indicadores de escadas.\n- Linha de rota para objetivos.\n- Melhorias no cooperativo.\n- Corre\u00E7\u00F5es na tradu\u00E7\u00E3o PT-BR.\n- Melhorias nas op\u00E7\u00F5es de v\u00EDdeo.",
+    "packageSha256": "3de583fef1303a2320cf100fdca62f82f0118087338201048677ab0790faea9c"
+  }
 }
